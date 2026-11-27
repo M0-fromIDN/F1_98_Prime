@@ -1,0 +1,1 @@
+ C:\\Users\\sukas\\Documents\\project\\pokemon-go\\.dart_tool\\flutter_build\\b98aa04001558eb66941140a22001ca6\\native_assets.json: 
